@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Común: AI that belongs to the group that uses it</title>
+<meta name="description" content="Free software that lets an organization run open AI models on its own computers, with no internet and no accounts, under rules it votes on.">
+<link rel="alternate" hreflang="es" href="../">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2324438f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="./">Común</a>
+  <a href="../" hreflang="es" lang="es">Español</a>
+</header>
+
+<main>
+<h1>Artificial intelligence that belongs to the group that uses it.</h1>
+<p class="lead">Común is free software that lets an organization run open AI models on its own computers, with no internet and no accounts. The group writes its rules in a charter, and the software follows them.</p>
+
+<div class="charter">
+  <p>Part of a charter, as a group writes it:</p>
+  <ul>
+    <li>No recording is kept.</li>
+    <li>Minutes are saved only if the group approves them by consensus, and are deleted after 90 days.</li>
+    <li>Only the facilitator can take a copy of the minutes.</li>
+    <li>The group can change these rules at any meeting, by consensus.</li>
+  </ul>
+</div>
+
+<h2>Tools</h2>
+
+<section class="tool">
+  <h3>Sala Común</h3>
+  <p>For meetings. Live captions in Spanish and English, and in Mixtec as a trial; minutes the group approves by vote; a private workshop for translating and drafting. It starts from a USB stick on a laptop the group already has, without touching its disk.</p>
+  <p><a href="https://github.com/rderoock/comun">Code</a></p>
+</section>
+
+<section class="tool">
+  <h3>Aprende Común</h3>
+  <p>For the group's language. With recordings each person agrees to share, it adapts Meta's speech model so it hears the group better. It trains on a computer the group trusts, brings the model back encrypted, and the group votes on whether to use it.</p>
+  <p><a href="https://github.com/rderoock/aprende">Code</a></p>
+</section>
+
+<section class="tool">
+  <h3>Morral Común</h3>
+  <p>For working alone. A second USB stick for Tails that translates, explains in plain words, summarizes and drafts with no network, using the group's word list.</p>
+  <p><a href="https://github.com/rderoock/morral">Code</a></p>
+</section>
+
+<h2>How it works</h2>
+<ul class="principles">
+  <li><strong>The charter is the configuration.</strong> What the group agrees on is what the software does, and at the end of each meeting everyone sees what was kept.</li>
+  <li><strong>No voice goes into a model without consent.</strong> If someone deletes their sample, every model trained on it is flagged so it isn't used again.</li>
+  <li><strong>There is no central server and no telemetry.</strong> Meetings, voices and models stay on the group's own drives.</li>
+  <li><strong>We test what the models soften.</strong> In invented meetings about mining, detentions and femicide, every model softened or left out something, and we publish that.</li>
+</ul>
+
+<h2>Status</h2>
+<p>Prototype, December 2026. Every change runs automated tests, including the real models and starting the USB stick in a virtual machine. It hasn't been used in a real meeting or on a physical laptop yet, so try it with invented meetings. The code will move from GitHub to <a href="https://codeberg.org">Codeberg</a>.</p>
+</main>
+
+<footer>
+  <p>Made by Roberto de Roock, at the Everett Program for Technology and Social Change, University of California, Santa Cruz.</p>
+  <p>To report a security problem, use GitHub's private reporting on the repository it concerns.</p>
+  <p>This page loads nothing from other sites and counts no visits. Text under CC BY-SA 4.0; code under AGPL-3.0.</p>
+</footer>
+</body>
+</html>
