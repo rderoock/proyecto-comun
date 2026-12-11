@@ -1,4 +1,4 @@
-/* One ink on plain paper, like a handout printed for an assembly. */
+/* One light ink on dark paper. Dark only. */
 
 @font-face {
   font-family: "Atkinson Hyperlegible Next";
@@ -20,16 +20,9 @@
 }
 
 :root {
-  --paper: #edefe8;
-  --ink: #24438f;
-  color-scheme: light dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #17244a;
-    --ink: #e4e8f3;
-  }
+  --paper: #17244a;
+  --ink: #e4e8f3;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -83,6 +76,32 @@ h1 {
 }
 
 .lead { font-size: 1.3rem; margin: 0 0 2.5rem; }
+
+/* The three tools in a line, each a link to its section. */
+.tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 3.5rem;
+}
+.tools a {
+  display: block;
+  border-top: 3px solid var(--ink);
+  padding-top: 0.6rem;
+  text-decoration: none;
+}
+.tools b {
+  display: block;
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+.tools span { display: block; font-size: 1.05rem; line-height: 1.35; margin-top: 0.2rem; }
+.tools a:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+@media (max-width: 22rem) {
+  .tools { grid-template-columns: 1fr; }
+}
 
 /* A slip of the rules a group voted on: the charter is what the software does. */
 .charter {
