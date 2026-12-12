@@ -55,12 +55,39 @@
   <p><a href="https://github.com/rderoock/morral">Código</a></p>
 </section>
 
+<h2>Tres ejemplos</h2>
+
+<section class="tool example">
+  <h3>Una junta de padres en una organización comunitaria</h3>
+  <p>La laptop de la organización arranca desde la memoria de Sala. Las familias entran al Wi-Fi con sus teléfonos y leen subtítulos en español e inglés. Al final, el grupo aprueba el acta por consenso; se guarda en la memoria del grupo y se borra a los 90 días.</p>
+  <p><strong>Protege:</strong> lo que se dice no sale de la sala ni llega a ninguna empresa. <strong>No protege:</strong> de alguien que grabe con su propio teléfono o copie el acta a mano.</p>
+</section>
+
+<section class="tool example">
+  <h3>Organizadoras bajo vigilancia</h3>
+  <p>Con la carta de alto riesgo, Sala no guarda grabación, subtítulos ni acta: todo vive en la memoria de la laptop y desaparece al apagarla. Después, una organizadora trabaja sola en Tails con Morral para traducir o resumir sin red.</p>
+  <p><strong>Protege:</strong> a quien después se lleve la laptop o pida las actas no le queda nada que encontrar. <strong>No protege:</strong> de una computadora ya intervenida, de un informante en la reunión ni de los errores del modelo; lo que escribe es un borrador que hay que revisar.</p>
+</section>
+
+<section class="tool example">
+  <h3>Un programa de lengua</h3>
+  <p>Cada hablante decide si su grabación sirve solo para probar o también para entrenar. Aprende entrena en una computadora de confianza, devuelve el modelo cifrado a la memoria del grupo y el grupo vota si lo usa.</p>
+  <p><strong>Protege:</strong> ninguna voz entra a un modelo sin permiso, y si alguien retira su muestra, los modelos entrenados con ella quedan marcados. <strong>No protege:</strong> la computadora que entrena ve las muestras mientras trabaja, y un modelo entrenado no puede olvidar una muestra; hay que entrenar otro.</p>
+</section>
+
 <h2>Cómo trabaja</h2>
 <ul class="principles">
   <li><strong>La carta es la configuración.</strong> Lo que el grupo acuerda es lo que el programa hace, y al final de cada reunión todos ven qué se guardó.</li>
   <li><strong>Ninguna voz entra a un modelo sin permiso.</strong> Si alguien borra su muestra, los modelos entrenados con ella quedan marcados para no volver a usarse.</li>
   <li><strong>No hay servidor central ni telemetría.</strong> Las reuniones, las voces y los modelos se quedan en las memorias del grupo.</li>
   <li><strong>Probamos qué suavizan los modelos.</strong> En reuniones inventadas sobre minería, detenciones y feminicidios, todos los modelos suavizaron u omitieron algo, y así lo publicamos.</li>
+</ul>
+
+<h2>Para quién</h2>
+<ul class="principles">
+  <li><strong>Organizaciones y comunidades.</strong> Buscamos sitios que quieran probar Común en sus reuniones o con su lengua y decidir con nosotros qué cambia. El contacto es por el Programa Everett.</li>
+  <li><strong>Estudiantes.</strong> Cada herramienta es un programa pequeño y legible, con pruebas, y su documentación explica cada decisión: qué se guarda, quién decide y de qué protege.</li>
+  <li><strong>Ingenieras e ingenieros.</strong> Python y FastAPI; whisper.cpp y llama.cpp fijados por commit; los modelos Omnilingual de Meta para más de 1,600 lenguas; cada modelo verificado por SHA-256; una memoria Debian que CI arranca con arranque seguro. Cada herramienta tiene su modelo de amenazas: <a href="https://github.com/rderoock/comun/blob/main/MODELO-DE-AMENAZAS.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>
 
 <h2>Estado</h2>

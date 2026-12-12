@@ -55,12 +55,39 @@
   <p><a href="https://github.com/rderoock/morral">Code</a></p>
 </section>
 
+<h2>Three examples</h2>
+
+<section class="tool example">
+  <h3>A parents' meeting at a community organization</h3>
+  <p>The organization's laptop starts from the Sala stick. Families join its Wi-Fi with their phones and read captions in Spanish and English. At the end the group approves the minutes by consensus; they are kept on the group's drive and deleted after 90 days.</p>
+  <p><strong>Protects:</strong> what is said stays in the room and reaches no company. <strong>Doesn't protect:</strong> against someone recording on their own phone or copying the minutes by hand.</p>
+</section>
+
+<section class="tool example">
+  <h3>Organizers under surveillance</h3>
+  <p>With the high-risk charter, Sala keeps no recording, captions or minutes: everything lives in the laptop's memory and is gone when it shuts down. Afterwards an organizer works alone in Tails with Morral to translate or summarize with no network.</p>
+  <p><strong>Protects:</strong> whoever later takes the laptop or demands the minutes finds nothing. <strong>Doesn't protect:</strong> against a computer that is already compromised, an informant in the room, or the model's mistakes; what it writes is a draft to check.</p>
+</section>
+
+<section class="tool example">
+  <h3>A language program</h3>
+  <p>Each speaker decides whether their recording is only for testing or for training too. Aprende trains on a computer the group trusts, brings the model back encrypted to the group's drive, and the group votes on whether to use it.</p>
+  <p><strong>Protects:</strong> no voice goes into a model without consent, and if someone withdraws their sample, every model trained on it is flagged. <strong>Doesn't protect:</strong> the training computer sees the samples while it works, and a trained model can't forget a sample; the group has to train another.</p>
+</section>
+
 <h2>How it works</h2>
 <ul class="principles">
   <li><strong>The charter is the configuration.</strong> What the group agrees on is what the software does, and at the end of each meeting everyone sees what was kept.</li>
   <li><strong>No voice goes into a model without consent.</strong> If someone deletes their sample, every model trained on it is flagged so it isn't used again.</li>
   <li><strong>There is no central server and no telemetry.</strong> Meetings, voices and models stay on the group's own drives.</li>
   <li><strong>We test what the models soften.</strong> In invented meetings about mining, detentions and femicide, every model softened or left out something, and we publish that.</li>
+</ul>
+
+<h2>Who it's for</h2>
+<ul class="principles">
+  <li><strong>Organizations and communities.</strong> We're looking for sites that want to try Común in their meetings or with their language, and to decide with us what changes. Contact is through the Everett Program.</li>
+  <li><strong>Students.</strong> Each tool is a small, readable program with tests, and its docs explain every decision: what is kept, who decides, and what it protects against.</li>
+  <li><strong>Engineers.</strong> Python and FastAPI; whisper.cpp and llama.cpp pinned by commit; Meta's Omnilingual models for 1,600+ languages; every model checked by SHA-256; a Debian stick that CI boots with Secure Boot on. Each tool has its threat model: <a href="https://github.com/rderoock/comun/blob/main/THREAT-MODEL.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>
 
 <h2>Status</h2>
