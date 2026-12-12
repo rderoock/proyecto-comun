@@ -80,7 +80,7 @@ h1 {
 /* The three tools in a line, each a link to its section. */
 .tools {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin: 0 0 3.5rem;
 }
@@ -97,8 +97,13 @@ h1 {
   letter-spacing: -0.015em;
   line-height: 1.15;
 }
+.tools a.planned { border-top-style: dashed; }
 .tools span { display: block; font-size: 1.05rem; line-height: 1.35; margin-top: 0.2rem; }
 .tools a:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+@media (max-width: 34rem) {
+  .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; }
+}
+.soon { font-weight: 400; opacity: 0.7; font-size: 0.8em; }
 @media (max-width: 22rem) {
   .tools { grid-template-columns: 1fr; }
 }
