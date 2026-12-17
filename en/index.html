@@ -7,13 +7,13 @@
 <meta name="description" content="Free software that lets a community document and teach its language and run open AI models on its own computers, with no internet, under rules it votes on.">
 <link rel="alternate" hreflang="es" href="../">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2317244a'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../style.css?v=6">
+<link rel="stylesheet" href="../style.css?v=8">
 </head>
 <body>
 <header>
   <a class="name" href="./">Común</a>
   <nav class="sections" aria-label="Sections"><ul><li><a href="#why">Why</a></li><li><a href="#tools">Tools</a></li><li><a href="#examples">Examples</a></li><li><a href="#how">How it works</a></li><li><a href="#who">Who it's for</a></li><li><a href="#status">Status</a></li></ul></nav>
-  <a href="../" hreflang="es" lang="es">Español</a>
+  <span class="right"><a href="#contact">Contact</a> &middot; <a href="../" hreflang="es" lang="es">Español</a></span>
 </header>
 
 <main>
@@ -102,18 +102,24 @@
 
 <h2 id="who">Who it's for</h2>
 <ul class="principles">
-  <li><strong>Communities and language programs.</strong> We're looking for sites that want to try Común with their language or in their meetings, and to decide with us what changes. Contact is through the Everett Program.</li>
+  <li><strong>Communities and language programs.</strong> We're looking for sites that want to try Común with their language or in their meetings, and to decide with us what changes. Write to the <a href="#contact">Everett Program</a>.</li>
   <li><strong>Students.</strong> Each tool is a small, readable program with tests, and its docs explain every decision: what is kept, who decides, and what it protects against.</li>
   <li><strong>Engineers.</strong> Python and FastAPI; whisper.cpp and llama.cpp pinned by commit; Meta's Omnilingual models for 1,600+ languages; every model checked by SHA-256; a Debian stick that CI boots with Secure Boot on. Each tool has its threat model: <a href="https://github.com/rderoock/comun/blob/main/THREAT-MODEL.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>
 
 <h2 id="status">Status</h2>
 <p>Prototype, December 2026. Every change runs automated tests with stand-in models and starts the USB stick, without models, in a virtual machine; a test with the real models runs on request. The tools have been tested on the developer's own hardware (several laptops, desktops and phones), and test meetings with the real models were held with phones joining over Wi-Fi. Everything else, including the stick on a real laptop and on Windows, is untested, and no group has used it in a real meeting, so try it with invented meetings. The <a href="https://github.com/rderoock/comun#what-has-been-tested">README</a> says what has and has not been tested. The stick starts laptops with an Intel or AMD processor from 2013 on, usually Windows machines. The version for MacBooks with Apple chips, using a small travel router for the Wi-Fi, is written but not yet tried. The code will move from GitHub to <a href="https://codeberg.org">Codeberg</a>.</p>
+<h2 id="contact">Contact</h2>
+<p>Común is built by <a href="https://deroock.net">Roberto de Roock</a>, Associate Professor of Education and Dorothy E. Everett Chair at UC Santa Cruz, with the <a href="https://everettprogram.ucsc.edu">Everett Program for Technology and Social Change</a>, where students and community partners build technology together.</p>
+<ul class="principles">
+  <li><strong>Communities and organizations:</strong> <a href="mailto:everettprogram@ucsc.edu">everettprogram@ucsc.edu</a></li>
+  <li><strong>Roberto:</strong> <a href="mailto:rderoock@ucsc.edu">rderoock@ucsc.edu</a>, or <a href="mailto:rderoock@proton.me">rderoock@proton.me</a> for sensitive messages</li>
+  <li><strong>Bugs and questions:</strong> the issues page of each tool on GitHub. Security problems go through GitHub&rsquo;s private vulnerability reporting.</li>
+</ul>
 </main>
 
 <footer>
   <p>Made by Roberto de Roock, at the Everett Program for Technology and Social Change, University of California, Santa Cruz.</p>
-  <p>To report a security problem, use GitHub's private reporting on the repository it concerns.</p>
   <p>This page loads nothing from other sites and counts no visits. Text under CC BY-SA 4.0; code under AGPL-3.0.</p>
 </footer>
 </body>
