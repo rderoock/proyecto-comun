@@ -1,6 +1,6 @@
 # proyecto-comun
 
-The site for Común: [Sala](https://github.com/rderoock/comun), [Aprende](https://github.com/rderoock/aprende), [Morral](https://github.com/rderoock/morral) and, as an early prototype, [Enseña](https://github.com/rderoock/serambi). Archivo is still a design.
+The site for Común, at https://rderoock.github.io/proyecto-comun/: [Sala](https://github.com/rderoock/comun), [Aprende](https://github.com/rderoock/aprende), [Morral](https://github.com/rderoock/morral) and, as an early prototype, [Enseña](https://github.com/rderoock/serambi). Archivo is still a design.
 
 Two static pages, Spanish (`index.html`) and English (`en/index.html`), one stylesheet and the Atkinson Hyperlegible Next font (SIL Open Font License, `fonts/OFL.txt`). No scripts and nothing loaded from other sites. To preview: `python3 -m http.server` here, then open http://localhost:8000.
 
