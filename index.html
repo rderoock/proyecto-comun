@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Común: inteligencia artificial que pertenece al grupo que la usa</title>
-<meta name="description" content="Software libre para que una organización use modelos de IA abiertos en sus propias computadoras, sin internet y sin cuentas, bajo las reglas que vota.">
+<title>Común: inteligencia artificial y lenguas que pertenecen a la comunidad</title>
+<meta name="description" content="Software libre para que una comunidad documente y enseñe su lengua y use modelos de IA abiertos en sus propias computadoras, sin internet, bajo las reglas que vota.">
 <link rel="alternate" hreflang="en" href="en/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2317244a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -17,32 +17,34 @@
 
 <main>
 <h1>La inteligencia artificial también puede ser nuestra.</h1>
-<p class="lead">Común es software libre para que una organización use modelos de IA abiertos en sus propias computadoras, sin internet y sin cuentas. El grupo escribe sus reglas en una carta y el programa las cumple.</p>
+<p class="lead">Común es software libre para que una comunidad documente y enseñe su propia lengua, y use modelos de IA abiertos, en computadoras suyas, sin internet y sin cuentas. El grupo escribe sus reglas en una carta y el programa las cumple.</p>
 
 <nav class="tools" aria-label="Herramientas">
-  <a href="#sala"><b>Sala</b><span>Decidir juntos.</span></a>
-  <a href="#aprende"><b>Aprende</b><span>Aprender de nuestra voz.</span></a>
-  <a href="#morral"><b>Morral</b><span>Trabajar en privado.</span></a>
   <a href="#ensena"><b>Enseña</b><span>Aprender con quienes la hablan. Prototipo.</span></a>
+  <a href="#aprende"><b>Aprende</b><span>Aprender de nuestra voz.</span></a>
   <a href="#archivo" class="planned"><b>Archivo</b><span>Guardar nuestra lengua. En diseño.</span></a>
+  <a href="#sala"><b>Sala</b><span>Decidir juntos.</span></a>
+  <a href="#morral"><b>Morral</b><span>Trabajar en privado.</span></a>
 </nav>
 
 <div class="charter">
-  <p>Parte de una carta, como la escribe un grupo:</p>
+  <p>Parte de una carta, como la escribe una comunidad:</p>
   <ul>
-    <li>No se guarda ninguna grabación.</li>
-    <li>El acta se guarda solo si el grupo la aprueba por consenso, y se borra a los 90 días.</li>
-    <li>Solo la persona facilitadora puede sacar una copia del acta.</li>
-    <li>Estas reglas se cambian en cualquier reunión, por consenso.</li>
+    <li>Cada hablante decide si su grabación sirve solo para probar o también para entrenar.</li>
+    <li>Las grabaciones, correcciones y modelos se quedan en la memoria de la comunidad.</li>
+    <li>Cualquiera puede retirar su grabación; los modelos entrenados con ella quedan marcados.</li>
+    <li>La comunidad cambia estas reglas en cualquier reunión, por consenso.</li>
   </ul>
 </div>
 
-<h2>Herramientas</h2>
+<h2>Por qué</h2>
+<p>Los modelos de voz de las grandes empresas ya dicen cubrir miles de lenguas, muchas aprendidas de grabaciones de la Biblia y de datos reunidos sin las condiciones de las comunidades. Común usa modelos abiertos al revés: la comunidad decide si su lengua entra a un modelo, y sus grabaciones, correcciones y modelos quedan en sus manos.</p>
 
-<section class="tool" id="sala">
-  <h3>Sala Común</h3>
-  <p>Para reuniones. Subtítulos en vivo en español e inglés, y en mixteco a modo de prueba; actas que el grupo aprueba por votación; un taller privado para traducir y redactar, que puede usar un complemento de traducción que el grupo probó y votó. Arranca desde una memoria USB en una laptop que el grupo ya tiene, sin tocar su disco.</p>
-  <p><a href="https://github.com/rderoock/comun">Código</a></p>
+<h2>Herramientas</h2>
+<section class="tool" id="ensena">
+  <h3>Enseña Común <span class="soon">(prototipo)</span></h3>
+  <p>Para aprender la lengua con quienes la hablan. Una persona joven se sienta con una persona mayor y graba las escenas que ella cuenta: cada frase con su voz, lo que explica sobre sus palabras, y su confirmación cuando se la leen de vuelta. Quien aprende oye quién contó cada escena y quién la escribió. Las personas mayores también pueden corregir al modelo frase por frase, con su grabación y la razón, y la comunidad lo guarda como documentación y, si el grupo lo decide, como material para Aprende. La primera versión es una app para el teléfono llamada Serambi, hecha para el malayo de Singapur para que quien la desarrolla pudiera probarla antes de pedirle tiempo a una comunidad. Grabar escenas no necesita ningún modelo; corregir al modelo todavía llama a un modelo en línea si no se conecta a un servidor local. Ninguna comunidad la usa todavía.</p>
+  <p><a href="https://github.com/rderoock/serambi">Código</a></p>
 </section>
 
 <section class="tool" id="aprende">
@@ -51,24 +53,30 @@
   <p><a href="https://github.com/rderoock/aprende">Código</a></p>
 </section>
 
+<section class="tool" id="archivo">
+  <h3>Archivo Común <span class="soon">(en diseño)</span></h3>
+  <p>Para documentar una lengua a largo plazo. Un diccionario con variantes, grabaciones y el crédito de cada hablante; transcripciones que los hablantes corrigen, también de grabaciones antiguas que vuelven a la comunidad; y exportación a los formatos de los archivos de lenguas, con las reglas de acceso de la comunidad (etiquetas de Local Contexts) pegadas a cada pieza. Lo que alguien comparte en Sala pasa al archivo solo si dio permiso para eso.</p>
+</section>
+
+<section class="tool" id="sala">
+  <h3>Sala Común</h3>
+  <p>Para reuniones, y el paso que sigue a un modelo de la lengua: cuando una comunidad lo tiene, Sala puede subtitular su lengua. Subtítulos en vivo en español e inglés, y en mixteco a modo de prueba; actas que el grupo aprueba por votación; un taller privado para traducir y redactar, que puede usar un complemento de traducción que el grupo probó y votó. Arranca desde una memoria USB en una laptop que el grupo ya tiene, sin tocar su disco.</p>
+  <p><a href="https://github.com/rderoock/comun">Código</a></p>
+</section>
+
 <section class="tool" id="morral">
   <h3>Morral Común</h3>
   <p>Para trabajar a solas. Una segunda memoria USB para Tails que traduce, explica en palabras sencillas, resume y redacta sin red. Abre el paquete cifrado que hace Sala con lo que la carta deja llevar (las palabras del grupo, sus actas aprobadas) y borra cada acta en su fecha. El paquete también puede llevar el complemento de traducción del grupo, pero llamafile se cae al cargarlo en nuestras pruebas, así que por ahora Morral lo avisa y trabaja sin él.</p>
   <p><a href="https://github.com/rderoock/morral">Código</a></p>
 </section>
 
-<section class="tool" id="ensena">
-  <h3>Enseña Común <span class="soon">(prototipo)</span></h3>
-  <p>Para aprender la lengua con quienes la hablan. Una persona joven se sienta con una persona mayor y graba las escenas que ella cuenta: cada frase con su voz, lo que explica sobre sus palabras, y su confirmación cuando se la leen de vuelta. Quien aprende oye quién contó cada escena y quién la escribió. Las personas mayores también pueden corregir al modelo frase por frase, con su grabación y la razón, y la comunidad lo guarda como documentación y, si el grupo lo decide, como material para Aprende. La primera versión es una app para el teléfono llamada Serambi, hecha para el malayo de Singapur. Grabar escenas no necesita ningún modelo; corregir al modelo todavía llama a un modelo en línea si no se conecta a un servidor local. Ninguna comunidad la usa todavía.</p>
-  <p><a href="https://github.com/rderoock/serambi">Código</a></p>
-</section>
-
-<section class="tool" id="archivo">
-  <h3>Archivo Común <span class="soon">(en diseño)</span></h3>
-  <p>Para documentar una lengua a largo plazo. Un diccionario con variantes, grabaciones y el crédito de cada hablante; transcripciones que los hablantes corrigen, también de grabaciones antiguas que vuelven a la comunidad; y exportación a los formatos de los archivos de lenguas, con las reglas de acceso de la comunidad (etiquetas de Local Contexts) pegadas a cada pieza. Lo que alguien comparte en Sala pasa al archivo solo si dio permiso para eso.</p>
-</section>
-
 <h2>Tres ejemplos</h2>
+§
+<section class="tool example">
+  <h3>Un programa de lengua</h3>
+  <p>Cada hablante decide si su grabación sirve solo para probar o también para entrenar. Aprende entrena en una computadora de confianza, devuelve el modelo cifrado a la memoria del grupo y el grupo vota si lo usa.</p>
+  <p><strong>Protege:</strong> ninguna voz entra a un modelo sin permiso, y si alguien retira su muestra, los modelos entrenados con ella quedan marcados. <strong>No protege:</strong> la computadora que entrena ve las muestras mientras trabaja, y un modelo entrenado no puede olvidar una muestra; hay que entrenar otro.</p>
+</section>
 
 <section class="tool example">
   <h3>Una junta de padres en una organización comunitaria</h3>
@@ -82,23 +90,18 @@
   <p><strong>Protege:</strong> a quien después se lleve la laptop o pida las actas no le queda nada que encontrar. <strong>No protege:</strong> de una computadora ya intervenida, de un informante en la reunión ni de los errores del modelo; lo que escribe es un borrador que hay que revisar.</p>
 </section>
 
-<section class="tool example">
-  <h3>Un programa de lengua</h3>
-  <p>Cada hablante decide si su grabación sirve solo para probar o también para entrenar. Aprende entrena en una computadora de confianza, devuelve el modelo cifrado a la memoria del grupo y el grupo vota si lo usa.</p>
-  <p><strong>Protege:</strong> ninguna voz entra a un modelo sin permiso, y si alguien retira su muestra, los modelos entrenados con ella quedan marcados. <strong>No protege:</strong> la computadora que entrena ve las muestras mientras trabaja, y un modelo entrenado no puede olvidar una muestra; hay que entrenar otro.</p>
-</section>
-
 <h2>Cómo trabaja</h2>
 <ul class="principles">
   <li><strong>La carta es la configuración.</strong> Lo que el grupo acuerda es lo que el programa hace, y al final de cada reunión todos ven qué se guardó.</li>
   <li><strong>Ninguna voz entra a un modelo sin permiso.</strong> Si alguien borra su muestra, los modelos entrenados con ella quedan marcados para no volver a usarse.</li>
+  <li><strong>La comunidad se queda con todo.</strong> Las grabaciones, correcciones y modelos son suyos, también si el proyecto termina, según los Principios CARE para la gobernanza de datos indígenas.</li>
   <li><strong>No hay servidor central ni telemetría.</strong> Las reuniones, las voces y los modelos se quedan en las memorias del grupo.</li>
   <li><strong>Probamos qué suavizan los modelos.</strong> En reuniones inventadas sobre minería, detenciones y feminicidios, todos los modelos suavizaron u omitieron algo, y así lo publicamos.</li>
 </ul>
 
 <h2>Para quién</h2>
 <ul class="principles">
-  <li><strong>Organizaciones y comunidades.</strong> Buscamos sitios que quieran probar Común en sus reuniones o con su lengua y decidir con nosotros qué cambia. El contacto es por el Programa Everett.</li>
+  <li><strong>Comunidades y programas de lengua.</strong> Buscamos sitios que quieran probar Común con su lengua o en sus reuniones y decidir con nosotros qué cambia. El contacto es por el Programa Everett.</li>
   <li><strong>Estudiantes.</strong> Cada herramienta es un programa pequeño y legible, con pruebas, y su documentación explica cada decisión: qué se guarda, quién decide y de qué protege.</li>
   <li><strong>Ingenieras e ingenieros.</strong> Python y FastAPI; whisper.cpp y llama.cpp fijados por commit; los modelos Omnilingual de Meta para más de 1,600 lenguas; cada modelo verificado por SHA-256; una memoria Debian que CI arranca con arranque seguro. Cada herramienta tiene su modelo de amenazas: <a href="https://github.com/rderoock/comun/blob/main/MODELO-DE-AMENAZAS.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>

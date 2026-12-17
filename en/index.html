@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Común: AI that belongs to the group that uses it</title>
-<meta name="description" content="Free software that lets an organization run open AI models on its own computers, with no internet and no accounts, under rules it votes on.">
+<title>Común: AI and language that belong to the community</title>
+<meta name="description" content="Free software that lets a community document and teach its language and run open AI models on its own computers, with no internet, under rules it votes on.">
 <link rel="alternate" hreflang="es" href="../">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2317244a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../style.css">
@@ -17,32 +17,34 @@
 
 <main>
 <h1>Artificial intelligence can be ours too.</h1>
-<p class="lead">Común is free software that lets an organization run open AI models on its own computers, with no internet and no accounts. The group writes its rules in a charter, and the software follows them.</p>
+<p class="lead">Común is free software that lets a community document and teach its own language, and run open AI models, on computers it owns, with no internet and no accounts. The group writes its rules in a charter, and the software follows them.</p>
 
 <nav class="tools" aria-label="Tools">
-  <a href="#sala"><b>Sala</b><span>Deciding together.</span></a>
-  <a href="#aprende"><b>Aprende</b><span>Learning from our voices.</span></a>
-  <a href="#morral"><b>Morral</b><span>Working in private.</span></a>
   <a href="#ensena"><b>Enseña</b><span>Learning from those who speak it. Prototype.</span></a>
+  <a href="#aprende"><b>Aprende</b><span>Learning from our voices.</span></a>
   <a href="#archivo" class="planned"><b>Archivo</b><span>Keeping our language. In design.</span></a>
+  <a href="#sala"><b>Sala</b><span>Deciding together.</span></a>
+  <a href="#morral"><b>Morral</b><span>Working in private.</span></a>
 </nav>
 
 <div class="charter">
-  <p>Part of a charter, as a group writes it:</p>
+  <p>Part of a charter, as a community writes it:</p>
   <ul>
-    <li>No recording is kept.</li>
-    <li>Minutes are saved only if the group approves them by consensus, and are deleted after 90 days.</li>
-    <li>Only the facilitator can take a copy of the minutes.</li>
-    <li>The group can change these rules at any meeting, by consensus.</li>
+    <li>Each speaker decides whether their recording is for testing only or for training too.</li>
+    <li>Recordings, corrections and models stay on the community's own drive.</li>
+    <li>Anyone can withdraw a recording; models trained on it are flagged.</li>
+    <li>The community can change these rules at any meeting, by consensus.</li>
   </ul>
 </div>
 
-<h2>Tools</h2>
+<h2>Why</h2>
+<p>Speech models from large companies now claim thousands of languages, many learned from Bible recordings and data gathered without community terms. Común uses open models the other way around: the community decides whether its language enters a model at all, and its recordings, corrections and models stay in its hands.</p>
 
-<section class="tool" id="sala">
-  <h3>Sala Común</h3>
-  <p>For meetings. Live captions in Spanish and English, and in Mixtec as a trial; minutes the group approves by vote; a private workshop for translating and drafting, which can use a translation add-on the group has tested and voted for. It starts from a USB stick on a laptop the group already has, without touching its disk.</p>
-  <p><a href="https://github.com/rderoock/comun">Code</a></p>
+<h2>Tools</h2>
+<section class="tool" id="ensena">
+  <h3>Enseña Común <span class="soon">(prototype)</span></h3>
+  <p>For learning a language from the people who speak it. A young person sits with an elder and records the scenes the elder tells: each line in the elder's voice, what the elder says about its words, and the elder's confirmation when it is read back. Learners hear who told each scene and who wrote it down. Elders can also correct the model line by line, with a recording and the reason, which the community keeps as documentation and, if the group chooses, as material for Aprende. The first version is a phone app called Serambi, built for Singapore Malay so the developer could test it before asking any community for its time. Recording scenes needs no model; correcting the model still calls an online model unless it is pointed at a local server. No community is using it yet.</p>
+  <p><a href="https://github.com/rderoock/serambi">Code</a></p>
 </section>
 
 <section class="tool" id="aprende">
@@ -51,24 +53,30 @@
   <p><a href="https://github.com/rderoock/aprende">Code</a></p>
 </section>
 
+<section class="tool" id="archivo">
+  <h3>Archivo Común <span class="soon">(in design)</span></h3>
+  <p>For documenting a language over the long term. A dictionary with variants, recordings and credit to each speaker; transcripts that speakers correct, including old recordings returned to the community; and export to the formats language archives use, with the community's access rules (Local Contexts labels) attached to each item. What someone shares in Sala reaches the archive only if they agreed to that.</p>
+</section>
+
+<section class="tool" id="sala">
+  <h3>Sala Común</h3>
+  <p>For meetings, and the step that follows a language model: once a community has one, Sala can caption its language. Live captions in Spanish and English, and in Mixtec as a trial; minutes the group approves by vote; a private workshop for translating and drafting, which can use a translation add-on the group has tested and voted for. It starts from a USB stick on a laptop the group already has, without touching its disk.</p>
+  <p><a href="https://github.com/rderoock/comun">Code</a></p>
+</section>
+
 <section class="tool" id="morral">
   <h3>Morral Común</h3>
   <p>For working alone. A second USB stick for Tails that translates, explains in plain words, summarizes and drafts with no network. It opens the encrypted package Sala makes with what the charter lets members carry (the group's words, its approved minutes) and deletes each set of minutes on its date. The package can also carry the group's translation add-on, but llamafile crashes loading it in our checks, so for now Morral says so and works without it.</p>
   <p><a href="https://github.com/rderoock/morral">Code</a></p>
 </section>
 
-<section class="tool" id="ensena">
-  <h3>Enseña Común <span class="soon">(prototype)</span></h3>
-  <p>For learning a language from the people who speak it. A young person sits with an elder and records the scenes the elder tells: each line in the elder's voice, what the elder says about its words, and the elder's confirmation when it is read back. Learners hear who told each scene and who wrote it down. Elders can also correct the model line by line, with a recording and the reason, which the community keeps as documentation and, if the group chooses, as material for Aprende. The first version is a phone app called Serambi, built for Singapore Malay. Recording scenes needs no model; correcting the model still calls an online model unless it is pointed at a local server. No community is using it yet.</p>
-  <p><a href="https://github.com/rderoock/serambi">Code</a></p>
-</section>
-
-<section class="tool" id="archivo">
-  <h3>Archivo Común <span class="soon">(in design)</span></h3>
-  <p>For documenting a language over the long term. A dictionary with variants, recordings and credit to each speaker; transcripts that speakers correct, including old recordings returned to the community; and export to the formats language archives use, with the community's access rules (Local Contexts labels) attached to each item. What someone shares in Sala reaches the archive only if they agreed to that.</p>
-</section>
-
 <h2>Three examples</h2>
+§
+<section class="tool example">
+  <h3>A language program</h3>
+  <p>Each speaker decides whether their recording is only for testing or for training too. Aprende trains on a computer the group trusts, brings the model back encrypted to the group's drive, and the group votes on whether to use it.</p>
+  <p><strong>Protects:</strong> no voice goes into a model without consent, and if someone withdraws their sample, every model trained on it is flagged. <strong>Doesn't protect:</strong> the training computer sees the samples while it works, and a trained model can't forget a sample; the group has to train another.</p>
+</section>
 
 <section class="tool example">
   <h3>A parents' meeting at a community organization</h3>
@@ -82,23 +90,18 @@
   <p><strong>Protects:</strong> whoever later takes the laptop or demands the minutes finds nothing. <strong>Doesn't protect:</strong> against a computer that is already compromised, an informant in the room, or the model's mistakes; what it writes is a draft to check.</p>
 </section>
 
-<section class="tool example">
-  <h3>A language program</h3>
-  <p>Each speaker decides whether their recording is only for testing or for training too. Aprende trains on a computer the group trusts, brings the model back encrypted to the group's drive, and the group votes on whether to use it.</p>
-  <p><strong>Protects:</strong> no voice goes into a model without consent, and if someone withdraws their sample, every model trained on it is flagged. <strong>Doesn't protect:</strong> the training computer sees the samples while it works, and a trained model can't forget a sample; the group has to train another.</p>
-</section>
-
 <h2>How it works</h2>
 <ul class="principles">
   <li><strong>The charter is the configuration.</strong> What the group agrees on is what the software does, and at the end of each meeting everyone sees what was kept.</li>
   <li><strong>No voice goes into a model without consent.</strong> If someone deletes their sample, every model trained on it is flagged so it isn't used again.</li>
+  <li><strong>The community keeps everything.</strong> Recordings, corrections and models stay with it, including if the project ends, following the CARE Principles for Indigenous Data Governance.</li>
   <li><strong>There is no central server and no telemetry.</strong> Meetings, voices and models stay on the group's own drives.</li>
   <li><strong>We test what the models soften.</strong> In invented meetings about mining, detentions and femicide, every model softened or left out something, and we publish that.</li>
 </ul>
 
 <h2>Who it's for</h2>
 <ul class="principles">
-  <li><strong>Organizations and communities.</strong> We're looking for sites that want to try Común in their meetings or with their language, and to decide with us what changes. Contact is through the Everett Program.</li>
+  <li><strong>Communities and language programs.</strong> We're looking for sites that want to try Común with their language or in their meetings, and to decide with us what changes. Contact is through the Everett Program.</li>
   <li><strong>Students.</strong> Each tool is a small, readable program with tests, and its docs explain every decision: what is kept, who decides, and what it protects against.</li>
   <li><strong>Engineers.</strong> Python and FastAPI; whisper.cpp and llama.cpp pinned by commit; Meta's Omnilingual models for 1,600+ languages; every model checked by SHA-256; a Debian stick that CI boots with Secure Boot on. Each tool has its threat model: <a href="https://github.com/rderoock/comun/blob/main/THREAT-MODEL.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>
