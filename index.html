@@ -12,6 +12,7 @@
 <body>
 <header>
   <a class="name" href="./">Común</a>
+  <nav class="sections" aria-label="Secciones"><ul><li><a href="#por-que">Por qué</a></li><li><a href="#herramientas">Herramientas</a></li><li><a href="#ejemplos">Ejemplos</a></li><li><a href="#como">Cómo trabaja</a></li><li><a href="#para-quien">Para quién</a></li><li><a href="#estado">Estado</a></li></ul></nav>
   <a href="en/" hreflang="en" lang="en">English</a>
 </header>
 
@@ -37,10 +38,10 @@
   </ul>
 </div>
 
-<h2>Por qué</h2>
+<h2 id="por-que">Por qué</h2>
 <p>Los modelos de voz de las grandes empresas ya dicen cubrir miles de lenguas, muchas aprendidas de grabaciones de la Biblia y de datos reunidos sin las condiciones de las comunidades. Común usa modelos abiertos al revés: la comunidad decide si su lengua entra a un modelo, y sus grabaciones, correcciones y modelos quedan en sus manos.</p>
 
-<h2>Herramientas</h2>
+<h2 id="herramientas">Herramientas</h2>
 <section class="tool" id="ensena">
   <h3>Enseña Común <span class="soon">(prototipo)</span></h3>
   <p>Para aprender la lengua con quienes la hablan. Una persona joven se sienta con una persona mayor y graba las escenas que ella cuenta: cada frase con su voz, lo que explica sobre sus palabras, y su confirmación cuando se la leen de vuelta. Quien aprende oye quién contó cada escena y quién la escribió. Las personas mayores también pueden corregir al modelo frase por frase, con su grabación y la razón, y la comunidad lo guarda como documentación y, si el grupo lo decide, como material para Aprende. La primera versión es una app para el teléfono llamada Serambi, hecha para el malayo de Singapur para que quien la desarrolla pudiera probarla antes de pedirle tiempo a una comunidad. Grabar escenas no necesita ningún modelo; corregir al modelo todavía llama a un modelo en línea si no se conecta a un servidor local. Ninguna comunidad la usa todavía.</p>
@@ -70,7 +71,7 @@
   <p><a href="https://github.com/rderoock/morral">Código</a></p>
 </section>
 
-<h2>Tres ejemplos</h2>
+<h2 id="ejemplos">Tres ejemplos</h2>
 §
 <section class="tool example">
   <h3>Un programa de lengua</h3>
@@ -90,7 +91,7 @@
   <p><strong>Protege:</strong> a quien después se lleve la laptop o pida las actas no le queda nada que encontrar. <strong>No protege:</strong> de una computadora ya intervenida, de un informante en la reunión ni de los errores del modelo; lo que escribe es un borrador que hay que revisar.</p>
 </section>
 
-<h2>Cómo trabaja</h2>
+<h2 id="como">Cómo trabaja</h2>
 <ul class="principles">
   <li><strong>La carta es la configuración.</strong> Lo que el grupo acuerda es lo que el programa hace, y al final de cada reunión todos ven qué se guardó.</li>
   <li><strong>Ninguna voz entra a un modelo sin permiso.</strong> Si alguien borra su muestra, los modelos entrenados con ella quedan marcados para no volver a usarse.</li>
@@ -99,14 +100,14 @@
   <li><strong>Probamos qué suavizan los modelos.</strong> En reuniones inventadas sobre minería, detenciones y feminicidios, todos los modelos suavizaron u omitieron algo, y así lo publicamos.</li>
 </ul>
 
-<h2>Para quién</h2>
+<h2 id="para-quien">Para quién</h2>
 <ul class="principles">
   <li><strong>Comunidades y programas de lengua.</strong> Buscamos sitios que quieran probar Común con su lengua o en sus reuniones y decidir con nosotros qué cambia. El contacto es por el Programa Everett.</li>
   <li><strong>Estudiantes.</strong> Cada herramienta es un programa pequeño y legible, con pruebas, y su documentación explica cada decisión: qué se guarda, quién decide y de qué protege.</li>
   <li><strong>Ingenieras e ingenieros.</strong> Python y FastAPI; whisper.cpp y llama.cpp fijados por commit; los modelos Omnilingual de Meta para más de 1,600 lenguas; cada modelo verificado por SHA-256; una memoria Debian que CI arranca con arranque seguro. Cada herramienta tiene su modelo de amenazas: <a href="https://github.com/rderoock/comun/blob/main/MODELO-DE-AMENAZAS.md">Sala</a>, <a href="https://github.com/rderoock/aprende/blob/main/SECURITY.md">Aprende</a>, <a href="https://github.com/rderoock/morral/blob/main/SECURITY.md">Morral</a>.</li>
 </ul>
 
-<h2>Estado</h2>
+<h2 id="estado">Estado</h2>
 <p>Prototipo, diciembre de 2026. Cada cambio pasa pruebas automáticas con modelos simulados y arranca la memoria USB, sin modelos, en una máquina virtual; una prueba con los modelos reales corre cuando se pide. Las herramientas se han probado en el equipo de quien las desarrolla (varias laptops, computadoras de escritorio y teléfonos); con los modelos reales se hicieron reuniones de prueba con teléfonos conectados por Wi-Fi. Todo lo demás, incluida la memoria USB en una laptop real y en Windows, falta probarlo, y ningún grupo lo ha usado en una reunión de verdad, así que conviene probarlo con reuniones inventadas. El <a href="https://github.com/rderoock/comun/blob/main/LEEME.md#qué-se-ha-probado">LEEME</a> dice qué se probó y qué no. La memoria arranca laptops con procesador Intel o AMD de 2013 en adelante, casi siempre con Windows. La versión para MacBook con chip de Apple, con un router de viaje pequeño para el Wi-Fi, está escrita y falta probarla. El código se mudará de GitHub a <a href="https://codeberg.org">Codeberg</a>.</p>
 </main>
 

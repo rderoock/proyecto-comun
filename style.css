@@ -57,10 +57,17 @@ a:focus-visible {
 
 header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
+  gap: 0.6rem 1.5rem;
   margin-bottom: 4.5rem;
 }
+.sections { order: 3; flex-basis: 100%; }
+.sections ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.95rem; }
+.sections a { text-decoration: none; }
+.sections a:hover { text-decoration: underline; }
+h2[id] { scroll-margin-top: 1.5rem; }
 .name {
   font-weight: 800;
   font-size: 1.25rem;
@@ -80,7 +87,7 @@ h1 {
 /* The three tools in a line, each a link to its section. */
 .tools {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1rem;
   margin: 0 0 3.5rem;
 }
