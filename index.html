@@ -12,7 +12,7 @@
 <body>
 <header>
   <a class="name" href="./">Común</a>
-  <nav class="sections" aria-label="Secciones"><ul><li><a href="#por-que">Por qué</a></li><li><a href="#herramientas">Herramientas</a></li><li><a href="#ejemplos">Ejemplos</a></li><li><a href="#como">Cómo trabaja</a></li><li><a href="#para-quien">Para quién</a></li><li><a href="#estado">Estado</a></li></ul></nav>
+  <nav class="sections" aria-label="Secciones"><ul><li><a href="#por-que">Por qué</a></li><li><a href="#paquete">Paquete</a></li><li><a href="#herramientas">Herramientas</a></li><li><a href="#ejemplos">Ejemplos</a></li><li><a href="#como">Cómo trabaja</a></li><li><a href="#para-quien">Para quién</a></li><li><a href="#estado">Estado</a></li></ul></nav>
   <span class="right"><a href="#contacto">Contacto</a> &middot; <a href="en/" hreflang="en" lang="en">English</a></span>
 </header>
 
@@ -41,16 +41,20 @@
 <h2 id="por-que">Por qué</h2>
 <p>Los modelos de voz de las grandes empresas ya dicen cubrir miles de lenguas, muchas aprendidas de grabaciones de la Biblia y de datos reunidos sin las condiciones de las comunidades. Común usa modelos abiertos al revés: la comunidad decide si su lengua entra a un modelo, y sus grabaciones, correcciones y modelos quedan en sus manos.</p>
 
+<h2 id="paquete">El paquete de lengua</h2>
+<p>Lo que une a las herramientas es el <strong>paquete de lengua</strong>: una carpeta con la lengua de una comunidad y las reglas que ella puso. Tiene las escenas y grabaciones, cada una con quién la contó, quién la escribió, quién la confirmó y qué aceptó esa persona (pruebas, documentación, entrenamiento, compartir). Tiene las escrituras y variedades de la comunidad, quién puede oír qué y en qué temporada, y la carta. Son archivos sencillos, así que nada depende de un solo programa, y la comunidad se queda con la carpeta.</p>
+<p>Enseña escribe y lee paquetes. Aprende los lee y usa solo las grabaciones cuyos hablantes lo aceptaron. Archivo guardará un paquete a largo plazo y lo exportará a formatos de archivo. Un juego, un diccionario o cualquier otro programa también puede leer un paquete, y debe respetar su consentimiento. Sala y Morral todavía no leen paquetes; el plan es que Sala subtitule en la lengua del paquete con el modelo que Aprende entrenó con él. El <a href="https://github.com/rderoock/serambi/blob/main/docs/PACK-FORMAT.md">formato</a> está escrito una sola vez, en el repositorio de Serambi, con un <a href="https://github.com/rderoock/serambi/tree/main/packs/ms-sg">ejemplo</a> pequeño. Los paquetes no se publican con el código: un repositorio público muestra lo que tenga, así que el paquete de una comunidad se comparte solo si la comunidad lo decide.</p>
+
 <h2 id="herramientas">Herramientas</h2>
 <section class="tool" id="ensena">
   <h3>Enseña Común <span class="soon">(prototipo)</span></h3>
-  <p>Para aprender la lengua con quienes la hablan. Una persona joven se sienta con una persona mayor y graba las escenas que ella cuenta: cada frase con su voz, lo que explica sobre sus palabras, y su confirmación cuando se la leen de vuelta. Quien aprende oye quién contó cada escena y quién la escribió. Las personas mayores también pueden corregir al modelo frase por frase, con su grabación y la razón, y la comunidad lo guarda como documentación y, si el grupo lo decide, como material para Aprende. La primera versión es una app para el teléfono llamada Serambi, hecha para el malayo de Singapur para que quien la desarrolla pudiera probarla antes de pedirle tiempo a una comunidad. Grabar escenas no necesita ningún modelo; corregir al modelo todavía llama a un modelo en línea si no se conecta a un servidor local. Ninguna comunidad la usa todavía.</p>
+  <p>Para aprender la lengua con quienes la hablan. Una persona joven se sienta con una persona mayor y graba las escenas que ella cuenta: cada frase con su voz, lo que explica sobre sus palabras, y su confirmación cuando se la leen de vuelta. Quien aprende oye quién contó cada escena y quién la escribió. Las personas mayores también pueden corregir al modelo frase por frase, con su grabación y la razón, y la comunidad lo guarda como documentación y, si el grupo lo decide, como material para Aprende. La primera versión es una app para el teléfono llamada Serambi, hecha para el malayo de Singapur para que quien la desarrolla pudiera probarla antes de pedirle tiempo a una comunidad. Las escenas se pueden exportar como paquete de lengua, con el permiso de cada hablante pegado a ellas. Grabar escenas no necesita ningún modelo; corregir al modelo todavía llama a un modelo en línea si no se conecta a un servidor local. Ninguna comunidad la usa todavía.</p>
   <p><a href="https://rderoock.github.io/serambi/">Pruébala</a> · <a href="https://github.com/rderoock/serambi">Código</a> · <a href="https://github.com/rderoock/serambi#help-test-it">Ayuda a probarla</a></p>
 </section>
 
 <section class="tool" id="aprende">
   <h3>Aprende Común</h3>
-  <p>Para la lengua del grupo. Con las grabaciones que cada persona autoriza, ajusta el modelo de voz de Meta para que oiga mejor cómo habla el grupo. Entrena en una computadora de confianza, devuelve el modelo cifrado y el grupo vota si lo usa. También puede entrenar un complemento pequeño que enseña al modelo de texto a traducir la lengua del grupo, con pares de oraciones que la gente autoriza compartir. Antes de la votación, hablantes lo comparan con el modelo sin complemento en oraciones que no vio.</p>
+  <p>Para la lengua del grupo. Con las grabaciones que cada persona autoriza, ajusta el modelo de voz de Meta para que oiga mejor cómo habla el grupo. Entrena en una computadora de confianza, devuelve el modelo cifrado y el grupo vota si lo usa. También puede entrenar un complemento pequeño que enseña al modelo de texto a traducir la lengua del grupo, con pares de oraciones que la gente autoriza compartir. Lee paquetes de lengua y usa solo las grabaciones cuyos hablantes lo aceptaron. Antes de la votación, hablantes lo comparan con el modelo sin complemento en oraciones que no vio.</p>
   <p><a href="https://github.com/rderoock/aprende">Código</a></p>
 </section>
 
@@ -72,7 +76,6 @@
 </section>
 
 <h2 id="ejemplos">Tres ejemplos</h2>
-§
 <section class="tool example">
   <h3>Un programa de lengua</h3>
   <p>Cada hablante decide si su grabación sirve solo para probar o también para entrenar. Aprende entrena en una computadora de confianza, devuelve el modelo cifrado a la memoria del grupo y el grupo vota si lo usa.</p>
@@ -95,6 +98,7 @@
 <ul class="principles">
   <li><strong>La carta es la configuración.</strong> Lo que el grupo acuerda es lo que el programa hace, y al final de cada reunión todos ven qué se guardó.</li>
   <li><strong>Ninguna voz entra a un modelo sin permiso.</strong> Si alguien borra su muestra, los modelos entrenados con ella quedan marcados para no volver a usarse.</li>
+  <li><strong>El permiso viaja con la grabación.</strong> Un paquete de lengua lleva lo que cada hablante aceptó, y toda herramienta que lo lee lo respeta.</li>
   <li><strong>La comunidad se queda con todo.</strong> Las grabaciones, correcciones y modelos son suyos, también si el proyecto termina, según los Principios CARE para la gobernanza de datos indígenas.</li>
   <li><strong>No hay servidor central ni telemetría.</strong> Las reuniones, las voces y los modelos se quedan en las memorias del grupo.</li>
   <li><strong>Probamos qué suavizan los modelos.</strong> En reuniones inventadas sobre minería, detenciones y feminicidios, todos los modelos suavizaron u omitieron algo, y así lo publicamos.</li>
